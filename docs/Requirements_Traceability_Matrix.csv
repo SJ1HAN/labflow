@@ -49,3 +49,5 @@ UX-25,Enhancement,Implemented,src/Papers.tsx;src/FormulaReference.tsx,Distinct p
 
 UX-26,Enhancement,Implemented,src/model.ts;src/main.tsx;tests/model.test.mjs,Preserve all existing records during demo revision upgrade and import,Model Pass (18-test suite); browser Not Tested
 UX-27,Future,Not Implemented,none,Optional Google Workspace integration with consent,Not Implemented
+
+UX-28,Patch,Implemented,src/FundingCalls.tsx;src/fundingLinks.ts;src/i18n.ts,NRF guide and IRIS snapshot list link separation,Model execution pending; browser Not Tested

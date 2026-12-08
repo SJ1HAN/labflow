@@ -19,3 +19,5 @@ These excerpts come from actual user instructions; 1 and 2 are from the same mes
 10. User requested documents aligned to v2.3, preservation of dates and years in existing migration data, accurate budget figures and deployment evidence; confirmed site opens in InPrivate. Also asked whether Google Workspace integration is possible.
 
 11. User asked: “제반서류 모두 업데이트하렴”, “정 확 한 것으로 연구비와 최종 배포 커밋과 기능 수정본을 모두 일치시켜봐”, “기존 데이터 마이그레이션 관련해서는 그걸 해결할 방법이 없니” and “구글메일이나 드라이브 등 구글 워크스페이스 연동할 수 있을까???” (representative excerpts; Google integration discussed, not implemented).
+
+12. User requested checking v2.4 Google Workspace feasibility and, if unavailable, correcting NRF notices labelled IRIS as v2.3.1. The OAuth configuration was not present; the attribution patch was selected.

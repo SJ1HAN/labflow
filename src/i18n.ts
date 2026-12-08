@@ -1,6 +1,12 @@
 import {createContext,useContext} from 'react';
 export type Language='en'|'ko';
 export const dictionary:Record<string,string>={
+  "Snapshot source: IRIS. The agency and the notice platform are different. NRF entries include an official program guide; links are not individual notice links. Confirm exact deadlines on the official site.": "목록 확인 출처는 IRIS입니다. 담당기관과 공고 플랫폼을 구분하며, NRF 사업에는 재단의 공식 사업 안내를 함께 제공합니다. 링크는 개별 공고 상세 페이지가 아닙니다. 정확한 마감일은 공식 사이트에서 확인하세요.",
+  "IRIS notice list": "IRIS 공고 목록",
+  "NRF program guide": "NRF 사업 안내",
+  "Deadline": "마감일",
+  "National Research Foundation (NRF)": "한국연구재단(NRF)",
+  "Responsible agency": "담당 전문기관",
   "Dashboard": "대시보드",
   "Projects": "연구과제",
   "Tasks": "업무",
