@@ -44,3 +44,5 @@ Added annual budget, indirect arithmetic, migration preservation, year labels an
 
 ### Observed v2.2 release — 5e8540f
 16/16 tests PASS; TypeScript and Vite production build PASS; Vercel READY and production alias confirmed. New tests cover annual budget scope, year-one spending 84–92%, indirect costs at 16.49%, future allocations unknown, Korean ordinals, date filters, sample migration and preservation of custom expense records. Clipboard, compression, calendar clicks and paper section editing NOT TESTED in browser. curl error 6 for production hostname in local runtime. Follow-up compression build pending.
+
+- Final v2.2 source commit 87c6a62c3b39f40dd079e27b30c3b2ac4c66a32f: deployment dpl_4rpJm1JVnPcJ7tGciSzDEbKJ6YNi READY; production alias labflow-zeta.vercel.app mapped to this deployment; 16 tests passed, zero failed; npm reported zero vulnerabilities; TypeScript and Vite production build passed, 37 modules transformed. Clipboard compression is compiled but browser interaction remains unverified because local DNS resolution failed. No claim of real browser acceptance testing.
