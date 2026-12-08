@@ -8,3 +8,5 @@
 - Next: confirm new build/test results, commit genuine lockfile if retrieval works, verify actual browser interactions and screenshots. Final PDF deferred until user review.
 
 - Second commit 79ed5c9ef6e743b5dbfeb0b5f8004606cec4e86b: auto-build dpl_CJSvm2Y7tRUp7MjShURjBgWLNuaW. Vite 6.4.6, npm audit 0 vulnerabilities, 5 model tests passed, TypeScript and Vite production build passed. Retrieved 14959-byte npm-generated lockfile from build log chunks, parsed and checked root dependency versions. Third checkpoint commits lockfile and switches to npm ci, removes temporary lock logging, retains automated checks.
+
+- User review requested English/Korean switching and a separate usage guide. Added a React language context and explicit translation dictionary, persistent setting, header EN/KO controls, settings control, /guide route and dashboard guide link. Preserved canonical enum values and user-entered text. Added guide as an enhancement to the eight PRD routes; baseline document unchanged. Build and browser checks pending.

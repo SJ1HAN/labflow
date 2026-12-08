@@ -3,3 +3,5 @@
 2. “단순한 개발 계획이나 예시 코드 제공에 그치지 말고 ... 실제 개발, 소스코드 업로드, 온라인 배포, 기능 검증 및 개발 증빙자료 작성까지 수행해줘.”
 3. “Stage 2부터 실제 개발을 재개해줘. 계획이나 구상도 작성에 그치지 말고 실제 소스코드를 작성하고 GitHub에 커밋해.”
 These excerpts come from actual user instructions; 1 and 2 are from the same message. Further independent prompts should be captured during review.
+
+4. User review: “그리고 한영전환과 사용법을 간단히 알려주는 섹션이 별도로 있으면 좋을거같은데” — implemented as language controls and a guide.

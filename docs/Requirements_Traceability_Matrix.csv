@@ -10,7 +10,9 @@ F-08,Must,Implemented,src/main.tsx;src/model.ts,Calendar events and month naviga
 F-09,Must,Implemented,src/model.ts;src/main.tsx,Persistence and reset,Partial - model Pass; browser Not Tested
 F-10,Should,Implemented,src/main.tsx;src/style.css,Gantt timeline,Not Tested
 F-11,Should,Implemented,src/model.ts;src/main.tsx,JSON roundtrip and schema validation,Partial - model Pass; browser Not Tested
-F-12,Should,Not Implemented,none,Korean localization,Not Implemented
+F-12,Should,Implemented,src/i18n.ts;src/main.tsx;src/components.tsx;src/Guide.tsx,Language and persistence,Not Tested
 F-13,Should,Implemented,src/main.tsx;src/style.css,Theme persistence,Not Tested
 F-14,Should,Implemented,src/main.tsx;src/components.tsx,Spending charts,Not Tested
 F-15,Nice,Implemented,src/csv.ts;src/main.tsx,CSV escaping and filter export,Partial - model Pass; browser Not Tested
+
+UX-01,Enhancement,Implemented,src/Guide.tsx;src/main.tsx,Guide navigation,Not Tested
