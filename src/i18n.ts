@@ -417,7 +417,11 @@ export const dictionary:Record<string,string>={
   "Could not import DOCX. Use a valid document under 3 MB.": "DOCX를 가져오지 못했습니다. 3MB 이하의 정상 문서를 선택하세요.",
   "Discard unsaved document changes?": "저장하지 않은 문서 변경사항을 취소할까요?",
   "Local storage limits apply. Save the document and export a JSON backup.": "브라우저 저장 용량 제한이 있습니다. 문서를 저장하고 JSON으로 백업하세요.",
-  "Research note document is too large.": "연구노트 문서 용량이 너무 큽니다."
+  "Research note document is too large.": "연구노트 문서 용량이 너무 큽니다.",
+  "Official notice snapshot": "공식 공고 확인 목록",
+  "Selected notices from IRIS checked on the stated date. This is not a live feed. Confirm exact deadlines on the official site.": "표시된 날짜에 IRIS에서 확인한 일부 공고입니다. 실시간 연동이 아니므로 정확한 마감일은 공식 사이트에서 확인하세요.",
+  "Search notices": "공고 검색",
+  "Find on IRIS": "IRIS에서 확인"
 };
 export const translate=(language:Language,key:string)=>language==='ko'?(Object.prototype.hasOwnProperty.call(dictionary,key)?dictionary[key]:key):key;
 export const LanguageContext=createContext<Language>('en');

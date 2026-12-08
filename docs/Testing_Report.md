@@ -36,3 +36,5 @@ npm ci PASS; 0 vulnerabilities reported; 13 automated tests PASS; TypeScript and
 
 ## v2.1 checkpoint
 Added demo migration/idempotency test; rich editor, DOCX import, portal frames and paper route navigation require real browser verification. Build pending.
+
+- f9161ab build: npm ci, 14 tests, TypeScript, Vite build and deployment completed. Migration model test verifies five demo projects, three government projects, preservation of user records, valid data and idempotency. Browser tests and iframe policies remain unverified due to DNS failure. IRIS list snapshot verified from public official page; direct detail links were not available from that retrieved list, so snapshot links open the official list rather than claiming detail URLs. Rich editing and DOCX conversion not browser-tested.
