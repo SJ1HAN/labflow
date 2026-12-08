@@ -1,2 +1,3 @@
 # Verification checkpoint
-Source written. Model tests supplied, not yet executed. TypeScript and production build: Not Tested. Browser interactions, desktop/mobile visual checks, deployed public access, persistence and auto-deployment: Not Tested. No screenshots claimed. F-12 language selection and F-15 CSV export: Not Implemented. Update this record after observed results.
+First implementation a788105: TypeScript and Vite production build PASS (Vercel build logs). Deployment READY and production alias assigned. Git-triggered automatic deployment PASS (main SHA matches). npm install reported 1 high severity vulnerability. Public browser access: NOT TESTED; web retrieval tool failed to access domain. This does not establish downtime.
+Second implementation adds model tests to build and updates Vite; results pending. All interactive acceptance criteria and desktop/mobile checks remain NOT TESTED. No screenshots claimed. F-12 not implemented.

@@ -1,5 +1,8 @@
 # Development log — PRD v1.1
-- Initial repository: README-only commit 8e1d0d87af91d780f8d748b97cce5ce561f1c376. Existing GitHub and Vercel project created and linked by user. AI verified permissions and updated Vercel framework to Vite and Node 22.x.
-- Stage 2–4: AI authored React/TypeScript source, eight routes, shared state, fictional data, validation, CSS palette, core F-01–09 and F-10/11/13/14. Deferred F-12 and F-15. Native dialog and browser confirmation selected to avoid extra dependencies.
-- Environment: local Node 22.16.0 and npm 10.9.2 present; GitHub DNS resolution failed. Dependency installation, lockfile generation, build and browser tests are not yet verified.
-- Next: inspect actual Vercel build and GitHub commit, test all acceptance criteria, obtain screenshots, generate real lockfile. Final PDF report deferred until user review.
+- User created the existing GitHub and Vercel connection. AI rechecked repo permissions and updated Vercel to Vite / Node 22.x.
+- Initial README-only commit: 8e1d0d87af91d780f8d748b97cce5ce561f1c376.
+- First implementation commit: a78810590e7db5cd7b22df186facb8292841f68b. Eight routes, shared typed data, F-01–09, F-10/11/13/14, responsive CSS, model tests and initial documents.
+- Vercel automatically built that commit from main, deployment dpl_48wqX2h6rQBoPZ6tJbQhXJV4PiqZ; READY with production alias labflow-zeta.vercel.app. Build logs: tsc --noEmit && vite build succeeded; 28 modules transformed; npm install reported 1 high severity vulnerability.
+- Local Node and npm present; GitHub DNS resolution failed. Public web fetch of / and /tasks was inaccessible via available web tool; no browser tests claimed.
+- Second checkpoint: upgrade Vite 6.4.1 to 6.4.6 to address published advisories; run model tests in the Vercel build, add filtered CSV export with formula protection, collect real npm-generated lockfile from build logs. Official calendar labels use blue/navy. Korean localization deferred, not exposed as an inert button.
+- Next: confirm new build/test results, commit genuine lockfile if retrieval works, verify actual browser interactions and screenshots. Final PDF deferred until user review.

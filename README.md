@@ -19,7 +19,7 @@ React 18, TypeScript, Vite, CSS, browser History API and LocalStorage. No backen
 Node.js 22.x. Run npm install, then npm run dev. Run npm test for model checks and npm run build for type checking and production bundling. npm run preview serves dist locally. A generated lockfile is not yet available; do not use npm ci until one is created.
 
 ## Storage and limitations
-Data stays in this browser. Export JSON before clearing storage or switching devices. Import validates linked records and requires confirmation. Demo data is fictional. Readiness does not mean formal submission. Budget tracking is not institutional accounting. English interface only in this release; Korean localization and CSV export are deferred.
+Data stays in this browser. Export JSON before clearing storage or switching devices. Import validates linked records and requires confirmation. Demo data is fictional. Readiness does not mean formal submission. Budget tracking is not institutional accounting. English interface only; Korean localization is deferred. Task and expense CSV export uses current filters.
 
 ## Deployment
-Existing Vercel project: labflow. Assigned domain: https://labflow-zeta.vercel.app (production accessibility pending verification). SPA fallback configured in vercel.json. Actual build and browser checks must be recorded separately.
+Existing Vercel project: labflow. Assigned domain: https://labflow-zeta.vercel.app (production accessibility pending verification). SPA fallback configured in vercel.json. First production build and Git-triggered deployment confirmed. Browser checks remain pending; see docs/Testing_Report.md.
