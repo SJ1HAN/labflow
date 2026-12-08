@@ -400,7 +400,24 @@ export const dictionary:Record<string,string>={
   "Indicator unit": "지표 단위",
   "Quantitative achievement is actual divided by target; it is separate from checklist readiness.": "정량적 달성률은 실적값 ÷ 목표값으로 계산하며 제출 준비율과 별도입니다.",
   "Enter a positive target, non-negative actual value and unit.": "0보다 큰 목표값, 0 이상의 실적값 및 단위를 입력하세요.",
-  "Five new demo projects are available after backup and demo restore. Existing data is not automatically replaced.": "기존 데이터 백업 후 예시 데이터 복원을 선택하면 신규 예시 과제 5개를 확인할 수 있습니다. 기존 기록은 자동 교체되지 않습니다."
+  "Five new demo projects are available after backup and demo restore. Existing data is not automatically replaced.": "기존 데이터 백업 후 예시 데이터 복원을 선택하면 신규 예시 과제 5개를 확인할 수 있습니다. 기존 기록은 자동 교체되지 않습니다.",
+  "Embedded funding browser": "내장 과제공모 브라우저",
+  "Refresh portal": "새로고침",
+  "Hide embedded page": "내장 화면 숨기기",
+  "Show embedded page": "내장 화면 표시",
+  "Some official sites block embedded browsing. If the frame is blank or refused, use the official link below. No login credentials are collected by LabFlow.": "기관의 보안 정책에 따라 내장 화면이 차단될 수 있습니다. 빈 화면 또는 연결 거부 시 아래 원문 링크를 이용하세요. LabFlow는 로그인 정보를 수집하지 않습니다.",
+  "Word-style note editor": "문서형 연구노트 편집기",
+  "Save document": "문서 저장",
+  "New document": "새 문서",
+  "Font family": "글꼴",
+  "Font size": "글자 크기",
+  "Insert table": "표 삽입",
+  "Import DOCX": "Word 문서 가져오기",
+  "Edit here or import a local DOCX. Basic text and tables are converted; exact Word layout, images and advanced formatting are not preserved on import.": "여기서 직접 편집하거나 Word 문서를 가져오세요. 기본 텍스트·표를 변환하며 원본 레이아웃·사진·고급 서식은 가져오기에서 보존되지 않습니다.",
+  "Could not import DOCX. Use a valid document under 3 MB.": "DOCX를 가져오지 못했습니다. 3MB 이하의 정상 문서를 선택하세요.",
+  "Discard unsaved document changes?": "저장하지 않은 문서 변경사항을 취소할까요?",
+  "Local storage limits apply. Save the document and export a JSON backup.": "브라우저 저장 용량 제한이 있습니다. 문서를 저장하고 JSON으로 백업하세요.",
+  "Research note document is too large.": "연구노트 문서 용량이 너무 큽니다."
 };
 export const translate=(language:Language,key:string)=>language==='ko'?(Object.prototype.hasOwnProperty.call(dictionary,key)?dictionary[key]:key):key;
 export const LanguageContext=createContext<Language>('en');
