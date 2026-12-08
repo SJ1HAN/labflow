@@ -47,5 +47,5 @@ UX-23,Enhancement,Implemented,src/HomeSchedule.tsx,Date-specific agenda,Partial 
 UX-24,Enhancement,Implemented,src/RichNote.tsx,Clipboard image paste,Not Tested
 UX-25,Enhancement,Implemented,src/Papers.tsx;src/FormulaReference.tsx,Distinct paper editors and formulas,Not Tested
 
-UX-26,Enhancement,Implemented,src/model.ts;src/main.tsx;tests/model.test.mjs,Preserve all existing records during demo revision upgrade and import,Model execution pending; browser Not Tested
+UX-26,Enhancement,Implemented,src/model.ts;src/main.tsx;tests/model.test.mjs,Preserve all existing records during demo revision upgrade and import,Model Pass (18-test suite); browser Not Tested
 UX-27,Future,Not Implemented,none,Optional Google Workspace integration with consent,Not Implemented

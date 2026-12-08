@@ -17,3 +17,5 @@ These excerpts come from actual user instructions; 1 and 2 are from the same mes
 9. User requested v2.2: force dates and five years, annual budget labeling and sample >80% with 16.49% indirect, home date-specific agenda default today, Korean ordinal labels, paste images in notes, differentiated paper workspaces and optional engineering formulas. Keep logs.
 
 10. User requested documents aligned to v2.3, preservation of dates and years in existing migration data, accurate budget figures and deployment evidence; confirmed site opens in InPrivate. Also asked whether Google Workspace integration is possible.
+
+11. User asked: “제반서류 모두 업데이트하렴”, “정 확 한 것으로 연구비와 최종 배포 커밋과 기능 수정본을 모두 일치시켜봐”, “기존 데이터 마이그레이션 관련해서는 그걸 해결할 방법이 없니” and “구글메일이나 드라이브 등 구글 워크스페이스 연동할 수 있을까???” (representative excerpts; Google integration discussed, not implemented).
