@@ -13,3 +13,5 @@ These excerpts come from actual user instructions; 1 and 2 are from the same mes
 7. User requested schedule saving verification, all sample projects at year 1 of 4, funding call window, five paper sections, 3 government/1 industry/1 international examples and per-project budget, bilingual data labels, quantitative indicators wording, and Word-like research notes with photo/table. Existing data preservation prioritized.
 
 8. User clarified: force the five sample projects into existing data when requested, embed IRIS/NRF in funding page, use project names in calendar event labels, embed Word-style editor in note page, separate five paper menu items in sidebar; version 2.1.
+
+9. User requested v2.2: force dates and five years, annual budget labeling and sample >80% with 16.49% indirect, home date-specific agenda default today, Korean ordinal labels, paste images in notes, differentiated paper workspaces and optional engineering formulas. Keep logs.

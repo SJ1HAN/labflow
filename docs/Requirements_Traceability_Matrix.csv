@@ -41,3 +41,8 @@ UX-18,Enhancement,Implemented,src/model.ts,One-time demo update,Partial - model 
 UX-19,Enhancement,Implemented,src/FundingCalls.tsx,Embedded official portal with fallback,Not Tested
 UX-20,Enhancement,Implemented,src/RichNote.tsx,Inline rich note and DOCX import,Not Tested
 UX-21,Enhancement,Implemented,src/main.tsx;src/Papers.tsx,Separate manuscript routes,Not Tested
+
+UX-22,Enhancement,Implemented,src/model.ts;src/main.tsx,Annual allocation and demo spending,Not Tested
+UX-23,Enhancement,Implemented,src/HomeSchedule.tsx,Date-specific agenda,Not Tested
+UX-24,Enhancement,Implemented,src/RichNote.tsx,Clipboard image paste,Not Tested
+UX-25,Enhancement,Implemented,src/Papers.tsx;src/FormulaReference.tsx,Distinct paper editors and formulas,Not Tested

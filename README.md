@@ -39,3 +39,6 @@ Quantitative indicators support optional target, actual and unit fields, with ac
 One-time existing-demo upgrade, project-prefixed calendar, embedded IRIS/NRF/Bizinfo portal viewer with direct-link fallback, five independent paper navigation routes, inline rich note editor with basic local DOCX text/table import. Original Word layout and advanced features are not supported. Existing non-demo data is retained. Version 2.1.0.
 
 The embedded funding page includes a dated searchable IRIS snapshot as a fallback, with links to the official listing. It does not claim live aggregation or guaranteed framing. Rich editor reuses legacy tables/images; DOCX import is basic text/table conversion only.
+
+## v2.2
+Five-year demo period 2026–2030; annual budget allocation and year-scoped expenses, fictional year-one utilization 86–92% and indirect cost 16.49% of allocation. Existing custom expenses remain; future year allocation must be entered. Dashboard date agenda; Korean ordinals; clipboard image paste; differentiated paper forms and engineering formula reference. No official accounting or automatic literature search.
