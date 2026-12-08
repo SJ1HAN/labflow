@@ -19,3 +19,6 @@ Added model tests for expense calculation and schema migration, and trip range/n
 
 ### Observed feedback release — 68d7f35
 Vercel logs: npm ci PASS, 0 vulnerabilities reported; 8/8 automated tests PASS; TypeScript PASS; Vite 6.4.6 build PASS; 31 modules transformed. New tests: quantity × unit price, mismatched amount rejected, migration from v1; trip range generates three calendar days, invalid dates and empty note rejected, project deletion cascades to trips/notes. Production deployment dpl_7SBEs4CwFq6jc7kTWExreq6fBozK READY; alias mapped to this deployment. Dashboard placement, calendar colors, form CRUD, accessibility, mobile and public visitor browser testing NOT TESTED. Legacy migration tested on representative integer-KRW records, not all historical backups.
+
+## Multi-year and manuscript update
+Added tests for current-year filter and preservation, v2 migration and independent papers. Build, browser and UI verification pending. Prior 8/8 result remains historical.

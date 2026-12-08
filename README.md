@@ -26,3 +26,6 @@ Existing Vercel project: labflow. Assigned domain: https://labflow-zeta.vercel.a
 
 ## User review enhancements
 Expense calculator (direct/indirect, budget category, custom item, year, quantity, unit price); colored calendar with project-linked trips; per-project readiness near the dashboard top; research notes at /notes. Schema v2 migrates existing v1 local data/backups. Collaboration and invitations remain out of scope. The categories are illustrative, not institutional accounting rules.
+
+## Multi-year projects and papers
+Projects have a customizable type, total years (1–10) and manually selected current year. Milestones and deliverables are year-tagged, and previous years remain available. Dashboard shows current-year readiness and lifetime project budget utilization; mini calendar and upcoming trips link to the calendar. Independent manuscript workspace tracks paper stages and target dates. Schema v3 migrates v1/v2 records: old untagged milestones/deliverables default to year 1, old project type is unspecified; adjust these after migration. No shared workspace, course or CV features.
