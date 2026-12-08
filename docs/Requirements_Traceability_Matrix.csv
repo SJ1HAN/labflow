@@ -1,16 +1,16 @@
 ID,Priority,Implementation,Source,Test,Status
-F-01,Must,Implemented,src/main.tsx;src/components.tsx;src/model.ts,CRUD and cascade,Not Tested
-F-02,Must,Implemented,src/main.tsx;src/model.ts,Task completion and filtering,Not Tested
-F-03,Must,Implemented,src/model.ts;src/main.tsx,Date buffer and validation,Not Tested
-F-04,Must,Implemented,src/model.ts;src/main.tsx,Required readiness,Not Tested
-F-05,Must,Implemented,src/model.ts;src/main.tsx,Milestone ratio and CRUD,Not Tested
-F-06,Must,Implemented,src/model.ts;src/main.tsx,Budget calculation and overspend,Not Tested
+F-01,Must,Implemented,src/main.tsx;src/components.tsx;src/model.ts,CRUD and cascade,Partial - model Pass; browser Not Tested
+F-02,Must,Implemented,src/main.tsx;src/model.ts,Task completion and filtering,Partial - model Pass; browser Not Tested
+F-03,Must,Implemented,src/model.ts;src/main.tsx,Date buffer and validation,Partial - model Pass; browser Not Tested
+F-04,Must,Implemented,src/model.ts;src/main.tsx,Required readiness,Partial - model Pass; browser Not Tested
+F-05,Must,Implemented,src/model.ts;src/main.tsx,Milestone ratio and CRUD,Partial - model Pass; browser Not Tested
+F-06,Must,Implemented,src/model.ts;src/main.tsx,Budget calculation and overspend,Partial - model Pass; browser Not Tested
 F-07,Must,Implemented,src/main.tsx,Dashboard derived data,Not Tested
-F-08,Must,Implemented,src/main.tsx;src/model.ts,Calendar events and month navigation,Not Tested
-F-09,Must,Implemented,src/model.ts;src/main.tsx,Persistence and reset,Not Tested
+F-08,Must,Implemented,src/main.tsx;src/model.ts,Calendar events and month navigation,Partial - model Pass; browser Not Tested
+F-09,Must,Implemented,src/model.ts;src/main.tsx,Persistence and reset,Partial - model Pass; browser Not Tested
 F-10,Should,Implemented,src/main.tsx;src/style.css,Gantt timeline,Not Tested
-F-11,Should,Implemented,src/model.ts;src/main.tsx,JSON roundtrip and schema validation,Not Tested
+F-11,Should,Implemented,src/model.ts;src/main.tsx,JSON roundtrip and schema validation,Partial - model Pass; browser Not Tested
 F-12,Should,Not Implemented,none,Korean localization,Not Implemented
 F-13,Should,Implemented,src/main.tsx;src/style.css,Theme persistence,Not Tested
 F-14,Should,Implemented,src/main.tsx;src/components.tsx,Spending charts,Not Tested
-F-15,Nice,Implemented,src/csv.ts;src/main.tsx,CSV escaping and filter export,Not Tested
+F-15,Nice,Implemented,src/csv.ts;src/main.tsx,CSV escaping and filter export,Partial - model Pass; browser Not Tested
