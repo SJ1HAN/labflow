@@ -28,3 +28,5 @@ npm ci PASS; npm audit reported 0 vulnerabilities; 10 tests PASS, including year
 
 ## Third review checkpoint
 Added storage roundtrip, quota failure, invalid storage protection, demo count/year, bilingual title and media validation tests; browser verification pending.
+
+- 1c4b101: npm ci and 12 model tests PASS; TypeScript FAIL (TS2345 Event lacks Entry.id). Fixed title helper type and added indicator validation test. Browser test not yet performed.

@@ -392,7 +392,15 @@ export const dictionary:Record<string,string>={
   "Invalid photo. Choose PNG, JPEG or WebP up to 500 KB.": "PNG/JPEG/WebP 500KB 이하 사진을 선택하세요.",
   "All projects — select one below": "전체 과제 — 아래에서 과제 선택",
   "Project budget overview": "과제별 연구비 현황",
-  "No data is overwritten by the new demo.": "새 예시 데이터는 기존 기록을 자동으로 덮어쓰지 않습니다."
+  "No data is overwritten by the new demo.": "새 예시 데이터는 기존 기록을 자동으로 덮어쓰지 않습니다.",
+  "Target / actual": "목표 / 실적",
+  "Achievement": "달성률",
+  "Target value": "목표값",
+  "Actual value": "실적값",
+  "Indicator unit": "지표 단위",
+  "Quantitative achievement is actual divided by target; it is separate from checklist readiness.": "정량적 달성률은 실적값 ÷ 목표값으로 계산하며 제출 준비율과 별도입니다.",
+  "Enter a positive target, non-negative actual value and unit.": "0보다 큰 목표값, 0 이상의 실적값 및 단위를 입력하세요.",
+  "Five new demo projects are available after backup and demo restore. Existing data is not automatically replaced.": "기존 데이터 백업 후 예시 데이터 복원을 선택하면 신규 예시 과제 5개를 확인할 수 있습니다. 기존 기록은 자동 교체되지 않습니다."
 };
 export const translate=(language:Language,key:string)=>language==='ko'?(Object.prototype.hasOwnProperty.call(dictionary,key)?dictionary[key]:key):key;
 export const LanguageContext=createContext<Language>('en');
