@@ -44,3 +44,5 @@ v2.3.0 functional source commit `7938cb64409d687c2c1f331213f5c862bb1eb472`; Verc
 
 ## v2.3.1 patch
 User reported NRF items displayed an IRIS-only link and asked to check v2.4 feasibility. Vercel environment variable inventory was empty (including hidden production count). Google OAuth configuration is not available; no account connection attempted. Fixed source/agency distinction with dedicated link-selection helper, verified official NRF program guide, explicit IRIS list label and bilingual text. No storage/schema changes. Added regression test and updated package/UI versions. Build pending.
+
+Functional patch commit `6dae27aca03799e836252564db1b635149e95033`; deployment `dpl_DrimGuZTBJ11ycESk8tyTqcMhTmF` READY, production alias mapped. 19/19 tests passed, zero failures; TypeScript/Vite build passed (38 modules). Authenticated Vercel HTTP fetch of /calls and index-B8d3vrmL.js returned 200; bundle contains both Korean link labels. Actual browser rendering/link clicks remain unverified. A subsequent evidence-only commit may trigger a deployment with identical executable source; see main history and Vercel project for latest deployment.
