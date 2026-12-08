@@ -23,3 +23,6 @@ Data stays in this browser. Export JSON before clearing storage or switching dev
 
 ## Deployment
 Existing Vercel project: labflow. Assigned domain: https://labflow-zeta.vercel.app (assigned to a READY production deployment; unauthenticated browser verification pending). SPA fallback configured in vercel.json. First production build and Git-triggered deployment confirmed. Browser checks remain pending; see docs/Testing_Report.md.
+
+## User review enhancements
+Expense calculator (direct/indirect, budget category, custom item, year, quantity, unit price); colored calendar with project-linked trips; per-project readiness near the dashboard top; research notes at /notes. Schema v2 migrates existing v1 local data/backups. Collaboration and invitations remain out of scope. The categories are illustrative, not institutional accounting rules.

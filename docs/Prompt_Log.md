@@ -5,3 +5,5 @@
 These excerpts come from actual user instructions; 1 and 2 are from the same message. Further independent prompts should be captured during review.
 
 4. User review: “그리고 한영전환과 사용법을 간단히 알려주는 섹션이 별도로 있으면 좋을거같은데” — implemented as language controls and a guide.
+
+5. User review: requested an Excel-like research expense register based on reference tables; clearer internal/official calendar colors and project trips; per-project readiness on first screen; research notes per project; deferred invitations/workspace sharing. Requested documentation of actual changes.

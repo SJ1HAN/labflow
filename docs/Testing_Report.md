@@ -13,3 +13,6 @@ Second implementation adds model tests to build and updates Vite; results pendin
 User requested English/Korean switching and a separate guide. Source implemented; automated build and browser results pending. Earlier F-12 deferral was superseded by this change.
 
 Localization first build: 5 model tests passed; TypeScript FAIL TS2345 at main.tsx:41:1379. Fixed numeric key translation and added sixth test covering bilingual labels, fallback, canonical data and settings serialization. Full browser localization and guide tests remain Not Tested.
+
+## Post-review enhancements
+Added model tests for expense calculation and schema migration, and trip range/notes validation and deletion cascade. Build and browser outcomes pending. UI tests remain separate from model tests.

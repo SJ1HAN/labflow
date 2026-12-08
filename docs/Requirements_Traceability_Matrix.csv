@@ -16,3 +16,9 @@ F-14,Should,Implemented,src/main.tsx;src/components.tsx,Spending charts,Not Test
 F-15,Nice,Implemented,src/csv.ts;src/main.tsx,CSV escaping and filter export,Partial - model Pass; browser Not Tested
 
 UX-01,Enhancement,Implemented,src/Guide.tsx;src/main.tsx,Guide navigation,Not Tested
+
+UX-02,Enhancement,Implemented,src/model.ts;src/components.tsx;src/main.tsx,Expense calculator and migration,Not Tested
+UX-03,Enhancement,Implemented,src/model.ts;src/main.tsx,Calendar trips and colors,Not Tested
+UX-04,Enhancement,Implemented,src/main.tsx,Dashboard readiness drilldown,Not Tested
+UX-05,Enhancement,Implemented,src/model.ts;src/main.tsx,Research note CRUD,Not Tested
+UX-06,Deferred,Not Implemented,none,Shared workspaces and invites,Not Implemented
