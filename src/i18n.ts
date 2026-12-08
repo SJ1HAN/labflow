@@ -481,7 +481,11 @@ export const dictionary:Record<string,string>={
   "Dimensionless; r discount rate per year, n years; at r=0 use 1/n.": "무차원; r은 연 할인율, n은 기간(년), r=0이면 1/n.",
   "Currency per product unit; consistent cost scope, time horizon and discounting.": "제품 단위당 화폐; 비용 범위, 기간 및 할인 기준 일치.",
   "Currency; signed net cash flows, including initial investment at t=0.": "화폐; 부호가 있는 순현금흐름, t=0 초기 투자 포함.",
-  "Currency/year; SEC in kWh/kg, production in kg/year, price in currency/kWh.": "화폐/년; SEC kWh/kg, 생산량 kg/년, 전력단가 화폐/kWh."
+  "Currency/year; SEC in kWh/kg, production in kg/year, price in currency/kWh.": "화폐/년; SEC kWh/kg, 생산량 kg/년, 전력단가 화폐/kWh.",
+  "Image is being prepared.": "사진을 처리하고 있습니다.",
+  "Could not paste image. Use PNG, JPEG or WebP up to 20 MB.": "사진을 붙여넣지 못했습니다. 20MB 이하 PNG/JPEG/WebP를 사용하세요.",
+  "Paste screenshots with Ctrl+V or Cmd+V inside the document. Large clipboard images are resized and compressed.": "문서 본문에서 Ctrl+V 또는 Cmd+V로 스크린샷을 붙여넣으세요. 큰 사진은 자동 축소·압축합니다.",
+  "Demo projects and fictional expenses were updated once for v2.2; user-created records are retained.": "v2.2에서 예시 과제와 가상 지출을 한 차례 갱신했으며 사용자 작성 기록은 유지합니다."
 };
 export const translate=(language:Language,key:string)=>language==='ko'?(Object.prototype.hasOwnProperty.call(dictionary,key)?dictionary[key]:key):key;
 export const LanguageContext=createContext<Language>('en');

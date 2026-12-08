@@ -42,3 +42,5 @@ The embedded funding page includes a dated searchable IRIS snapshot as a fallbac
 
 ## v2.2
 Five-year demo period 2026–2030; annual budget allocation and year-scoped expenses, fictional year-one utilization 86–92% and indirect cost 16.49% of allocation. Existing custom expenses remain; future year allocation must be entered. Dashboard date agenda; Korean ordinals; clipboard image paste; differentiated paper forms and engineering formula reference. No official accounting or automatic literature search.
+
+Clipboard image paste accepts PNG/JPEG/WebP files up to 20 MB from the clipboard; larger images are resized/compressed to fit the image storage limit. Browser interaction has not been verified in the development environment.

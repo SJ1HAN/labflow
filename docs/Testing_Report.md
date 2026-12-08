@@ -41,3 +41,6 @@ Added demo migration/idempotency test; rich editor, DOCX import, portal frames a
 
 ## v2.2 checkpoint
 Added annual budget, indirect arithmetic, migration preservation, year labels and date events tests. Clipboard and paper UI not browser tested. Build pending.
+
+### Observed v2.2 release — 5e8540f
+16/16 tests PASS; TypeScript and Vite production build PASS; Vercel READY and production alias confirmed. New tests cover annual budget scope, year-one spending 84–92%, indirect costs at 16.49%, future allocations unknown, Korean ordinals, date filters, sample migration and preservation of custom expense records. Clipboard, compression, calendar clicks and paper section editing NOT TESTED in browser. curl error 6 for production hostname in local runtime. Follow-up compression build pending.
