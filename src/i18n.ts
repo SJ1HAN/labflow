@@ -121,7 +121,7 @@ export const dictionary:Record<string,string>={
   "Restore demo data": "예시 데이터 복원",
   "Clear all data": "모든 데이터 삭제",
   "About LabFlow": "LabFlow 소개",
-  "Integrated Research Management Workspace · PRD v1.1": "통합 연구 관리 작업공간 · PRD v1.1",
+  "Integrated Research Management Workspace · PRD v2.3": "통합 연구 관리 작업공간 · PRD v2.3",
   "Personal research administration only. Not an official accounting or submission system.": "개인 연구행정 관리용이며, 공식 회계 또는 제출 시스템이 아닙니다.",
   "LabFlow. · Less Administration, More Research.": "LabFlow. · 행정은 더 간편하게, 연구에 더 집중하세요.",
   "Edit": "수정",
@@ -485,7 +485,7 @@ export const dictionary:Record<string,string>={
   "Image is being prepared.": "사진을 처리하고 있습니다.",
   "Could not paste image. Use PNG, JPEG or WebP up to 20 MB.": "사진을 붙여넣지 못했습니다. 20MB 이하 PNG/JPEG/WebP를 사용하세요.",
   "Paste screenshots with Ctrl+V or Cmd+V inside the document. Large clipboard images are resized and compressed.": "문서 본문에서 Ctrl+V 또는 Cmd+V로 스크린샷을 붙여넣으세요. 큰 사진은 자동 축소·압축합니다.",
-  "Demo projects and fictional expenses were updated once for v2.2; user-created records are retained.": "v2.2에서 예시 과제와 가상 지출을 한 차례 갱신했으며 사용자 작성 기록은 유지합니다."
+  "Existing project dates, years and records are preserved. Restore demo data only after exporting a backup.": "기존 과제 기간, 연차 및 기록을 보존합니다. 백업을 내보낸 뒤에만 예시 데이터를 복원하세요."
 };
 export const translate=(language:Language,key:string)=>language==='ko'?(Object.prototype.hasOwnProperty.call(dictionary,key)?dictionary[key]:key):key;
 export const LanguageContext=createContext<Language>('en');

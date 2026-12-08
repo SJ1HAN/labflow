@@ -1,10 +1,10 @@
 # LabFlow.
 Integrated Research Management Workspace — Less Administration, More Research.
 
-LabFlow is a local-first research administration workspace for individual research assistants, graduate researchers and project coordinators. Baseline: PRD v1.1.
+LabFlow is a local-first research administration workspace for individual research assistants, graduate researchers and project coordinators. Planning baseline: PRD v1.1; current release specification: PRD v2.3.
 
 ## Features
-Eight PRD routes plus a separate User Guide: Dashboard, Projects, Tasks, Milestones, Deliverables, Budget, Calendar and Settings. Project-linked records, dual deadlines and review buffers, required-item readiness, milestone timeline, expense and budget calculations, monthly calendar, versioned LocalStorage, fictional demo data, JSON backups and dark theme.
+Eight original PRD routes: Dashboard, Projects, Tasks, Milestones, Deliverables, Budget, Calendar and Settings. Project-linked records, dual deadlines and review buffers, required-item readiness, milestone timeline, expense and budget calculations, monthly calendar, versioned LocalStorage, fictional demo data, JSON backups and dark theme.
 
 ## Technology and structure
 React 18, TypeScript, Vite, CSS, browser History API and LocalStorage. No backend or API keys.
@@ -41,6 +41,9 @@ One-time existing-demo upgrade, project-prefixed calendar, embedded IRIS/NRF/Biz
 The embedded funding page includes a dated searchable IRIS snapshot as a fallback, with links to the official listing. It does not claim live aggregation or guaranteed framing. Rich editor reuses legacy tables/images; DOCX import is basic text/table conversion only.
 
 ## v2.2
-Five-year demo period 2026–2030; annual budget allocation and year-scoped expenses, fictional year-one utilization 86–92% and indirect cost 16.49% of allocation. Existing custom expenses remain; future year allocation must be entered. Dashboard date agenda; Korean ordinals; clipboard image paste; differentiated paper forms and engineering formula reference. No official accounting or automatic literature search.
+Five-year demo period 2026–2030; annual budget allocation and year-scoped expenses, fictional year-one utilization 84–92% and indirect cost 16.49% of allocation. Existing custom expenses remain; future year allocation must be entered. Dashboard date agenda; Korean ordinals; clipboard image paste; differentiated paper forms and engineering formula reference. No official accounting or automatic literature search.
 
 Clipboard image paste accepts PNG/JPEG/WebP files up to 20 MB from the clipboard; larger images are resized/compressed to fit the image storage limit. Browser interaction has not been verified in the development environment.
+
+## v2.3 — data preservation
+17 routes in total (eight original, notes, funding calls, five paper routes, formula reference, guide). Upgrading existing data now changes only the demo revision marker after schema validation. Existing dates, current/total years, allocations, expenses, edited samples and deleted sample records are retained. Fresh storage still initializes five fictional projects with 2026–2030 dates and year-one utilization targets 86/89/92/84/88%; 16.49% of allocation is a fictional indirect-cost assumption. Explicit demo restore replaces records after confirmation. A previously overwritten date cannot be reconstructed without a backup. No account needed. Google Workspace OAuth/API integration is a future option, not implemented. Release evidence: see docs/Testing_Report.md.
