@@ -6,3 +6,6 @@ test('schema and cascade',()=>{const d=demo();assert.ok(validData(d));assert.ok(
 
 import {csv} from '../src/csv.ts';
 test('CSV escaping and spreadsheet formula protection',()=>{const result=csv([{title:'=SUM(1,2)',amount:250000},{title:'A "quoted" title',amount:0}],['title','amount']);assert.ok(result.includes('"\'=SUM(1,2)"'));assert.ok(result.includes('"A ""quoted"" title","0"'));});
+
+import {translate} from '../src/i18n.ts';
+test('English/Korean localization preserves canonical data',()=>{assert.equal(translate('en','Dashboard'),'Dashboard');assert.equal(translate('ko','Dashboard'),'대시보드');assert.equal(translate('ko','Official submission deadline'),'공식 제출기한');assert.equal(translate('ko','Unknown user text'),'Unknown user text');const d=demo();const title=d.projects[0].title;d.settings.language='ko';assert.ok(validData(JSON.parse(JSON.stringify(d))));assert.equal(d.projects[0].title,title);assert.equal(d.tasks[0].status,'To do')});
