@@ -25,6 +25,6 @@ UX-06,Deferred,Not Implemented,none,Shared workspaces and invites,Not Implemente
 
 UX-07,Enhancement,Implemented,src/main.tsx,Project-level budget summary,Not Tested
 UX-08,Enhancement,Implemented,src/HomeSchedule.tsx,Dashboard calendar and trips,Not Tested
-UX-09,Enhancement,Implemented,src/model.ts;src/components.tsx;src/main.tsx,Project years and history,Not Tested
+UX-09,Enhancement,Implemented,src/model.ts;src/components.tsx;src/main.tsx,Project years and history,Partial - model Pass; browser Not Tested
 UX-10,Enhancement,Implemented,src/model.ts;src/components.tsx,Custom project type,Not Tested
-UX-11,Enhancement,Implemented,src/Papers.tsx;src/model.ts,Paper workspace,Not Tested
+UX-11,Enhancement,Implemented,src/Papers.tsx;src/model.ts,Paper workspace,Partial - model Pass; browser Not Tested

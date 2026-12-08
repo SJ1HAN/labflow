@@ -310,7 +310,9 @@ export const dictionary:Record<string,string>={
   "Search papers": "논문 검색",
   "Title, authors or journal": "제목, 저자 또는 학술지",
   "No target journal": "목표 학술지 미지정",
-  "Enter authors and a valid paper stage or target date.": "저자와 유효한 논문 단계 및 목표일을 입력하세요."
+  "Enter authors and a valid paper stage or target date.": "저자와 유효한 논문 단계 및 목표일을 입력하세요.",
+  "Add custom type": "＋ 직접 유형 추가",
+  "Custom project type": "새 과제 유형 입력"
 };
 export const translate=(language:Language,key:string)=>language==='ko'?(Object.prototype.hasOwnProperty.call(dictionary,key)?dictionary[key]:key):key;
 export const LanguageContext=createContext<Language>('en');
