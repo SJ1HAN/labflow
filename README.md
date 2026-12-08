@@ -29,3 +29,6 @@ Expense calculator (direct/indirect, budget category, custom item, year, quantit
 
 ## Multi-year projects and papers
 Projects have a customizable type, total years (1–10) and manually selected current year. Milestones and deliverables are year-tagged, and previous years remain available. Dashboard shows current-year readiness and lifetime project budget utilization; mini calendar and upcoming trips link to the calendar. Independent manuscript workspace tracks paper stages and target dates. Schema v3 migrates v1/v2 records: old untagged milestones/deliverables default to year 1, old project type is unspecified; adjust these after migration. No shared workspace, course or CV features.
+
+## Third review
+Five fictional four-year projects (three government, one industry, one international) are available on fresh storage or explicit demo restore; existing local records are not overwritten. Funding portal links and saved calls, five paper tabs, per-project budget cards, title translations, performance indicators, and structured notes with photos and tables. Data remains local; notes are not a Word file or certified notebook. External calls are not scraped. Schema v4 preserves v3 records and adds calls; storage write verification and invalid-data preservation added.

@@ -28,3 +28,9 @@ UX-08,Enhancement,Implemented,src/HomeSchedule.tsx,Dashboard calendar and trips,
 UX-09,Enhancement,Implemented,src/model.ts;src/components.tsx;src/main.tsx,Project years and history,Partial - model Pass; browser Not Tested
 UX-10,Enhancement,Implemented,src/model.ts;src/components.tsx,Custom project type,Not Tested
 UX-11,Enhancement,Implemented,src/Papers.tsx;src/model.ts,Paper workspace,Partial - model Pass; browser Not Tested
+
+UX-12,Enhancement,Implemented,src/model.ts;src/main.tsx,Storage readback and invalid-data protection,Not Tested
+UX-13,Enhancement,Implemented,src/FundingCalls.tsx,Funding portals and saved calls,Not Tested
+UX-14,Enhancement,Implemented,src/Papers.tsx,Five paper sections,Not Tested
+UX-15,Enhancement,Implemented,src/NoteDocument.tsx,Structured notes photos and tables,Not Tested
+UX-16,Enhancement,Implemented,src/i18n.ts;src/components.tsx,Bilingual data labels,Not Tested

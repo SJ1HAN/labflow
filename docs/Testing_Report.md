@@ -25,3 +25,6 @@ Added tests for current-year filter and preservation, v2 migration and independe
 
 ### Observed multi-year release — 03eae11
 npm ci PASS; npm audit reported 0 vulnerabilities; 10 tests PASS, including year preservation and legacy migration/paper independence; TypeScript PASS; 33 Vite modules transformed; deployment READY (dpl_HS5LEp75kCcep6ntG3CHNDrFZv87) and alias mapping verified. The tests cover representative data, not real browser interactions. Follow-up UI refinements to localized type selection and current-year milestone labels require another build. Browser testing, mobile layout and screenshots remain not tested.
+
+## Third review checkpoint
+Added storage roundtrip, quota failure, invalid storage protection, demo count/year, bilingual title and media validation tests; browser verification pending.

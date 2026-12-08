@@ -9,7 +9,8 @@ const steps=[
 {route:'/budget',en:['Record spending','Select direct or indirect costs, choose a category, enter an item, quantity and unit price. Review calculated totals and overspend warnings.'],ko:['연구비 집행 관리','직접비·간접비와 비목을 선택하고 세부항목, 수량, 단가를 입력합니다. 자동 계산 금액과 초과 경고를 확인합니다.']},
 {route:'/calendar',en:['Review the calendar','Switch months or filter by project and event type. Add a business trip with destination, traveler and dates.'],ko:['캘린더 확인','월 이동 및 과제·일정별 필터를 사용하고 출장지, 출장자, 기간을 추가합니다.']},
 {route:'/',en:['Monitor the dashboard','Changes to tasks, deliverables, milestones and expenses are reflected automatically in the overview.'],ko:['대시보드 점검','업무, 산출물, 마일스톤 및 지출 변경사항이 대시보드에 자동 반영됩니다.']},
-{route:'/notes',en:['Write research notes','Record the author, date, research activity, results and next actions for each project. Mark drafts complete when ready.'],ko:['연구노트 작성','과제별 작성자, 작성일, 연구 내용, 결과 및 향후 계획을 기록하고 작성 완료 처리합니다.']},
+{route:'/notes',en:['Write research notes','Record the author, date, research activity, results and next actions for each project. Add photos and editable tables; mark drafts complete when ready.'],ko:['연구노트 작성','과제별 작성자, 작성일, 연구 내용, 결과 및 향후 계획을 기록하고 사진과 표를 추가하고 작성 완료 처리합니다.']},
+{route:'/calls',en:['Find funding calls','Open official funding portals and save a notice with its agency, deadline and source URL.'],ko:['과제공모 확인','공식 공고 사이트를 열고 관심 공모의 기관, 마감일, 원문 링크를 저장합니다.']},
 {route:'/papers',en:['Manage papers','Register independent manuscripts, choose a stage and target date, and record next actions.'],ko:['논문 작업 관리','논문별 진행 단계, 목표일, 저자 및 다음 작업을 등록합니다.']},
 {route:'/settings',en:['Back up your workspace','Data stays in this browser. Export JSON to save a backup, or restore fictional demo data to explore the service.'],ko:['작업공간 백업','데이터는 현재 브라우저에만 저장됩니다. JSON으로 백업하거나 가상 예시 데이터를 복원해 서비스를 체험하세요.']}
 ];

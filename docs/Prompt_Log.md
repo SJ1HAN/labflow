@@ -9,3 +9,5 @@ These excerpts come from actual user instructions; 1 and 2 are from the same mes
 5. User review: requested an Excel-like research expense register based on reference tables; clearer internal/official calendar colors and project trips; per-project readiness on first screen; research notes per project; deferred invitations/workspace sharing. Requested documentation of actual changes.
 
 6. User feedback: project-specific budget utilization; home calendar/trips; preserve annual milestone and deliverable records for multi-year projects; government, corporate contract and international joint project types plus custom types; paper section and grouped project/paper navigation; no coursework or CV. Requested log updates.
+
+7. User requested schedule saving verification, all sample projects at year 1 of 4, funding call window, five paper sections, 3 government/1 industry/1 international examples and per-project budget, bilingual data labels, quantitative indicators wording, and Word-like research notes with photo/table. Existing data preservation prioritized.
