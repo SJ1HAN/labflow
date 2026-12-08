@@ -30,3 +30,6 @@ npm ci PASS; npm audit reported 0 vulnerabilities; 10 tests PASS, including year
 Added storage roundtrip, quota failure, invalid storage protection, demo count/year, bilingual title and media validation tests; browser verification pending.
 
 - 1c4b101: npm ci and 12 model tests PASS; TypeScript FAIL (TS2345 Event lacks Entry.id). Fixed title helper type and added indicator validation test. Browser test not yet performed.
+
+### Observed third-review release — 10895a5
+npm ci PASS; 0 vulnerabilities reported; 13 automated tests PASS; TypeScript and Vite production build PASS; 35 transformed modules; Vercel READY, alias verified. New tests: all seven schedule types survive storage roundtrip using a mock Storage implementation, failed writes detected, invalid JSON preserved; 5 fictional projects and 1/4-year setup, bilingual titles, note media validation, quantitative indicator validation. No actual browser/localStorage interaction confirmed; local DNS resolution of production hostname failed. Photo upload, visual editing, external link navigation, localization completeness and mobile UI remain browser Not Tested.

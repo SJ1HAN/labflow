@@ -32,3 +32,5 @@ Projects have a customizable type, total years (1–10) and manually selected cu
 
 ## Third review
 Five fictional four-year projects (three government, one industry, one international) are available on fresh storage or explicit demo restore; existing local records are not overwritten. Funding portal links and saved calls, five paper tabs, per-project budget cards, title translations, performance indicators, and structured notes with photos and tables. Data remains local; notes are not a Word file or certified notebook. External calls are not scraped. Schema v4 preserves v3 records and adds calls; storage write verification and invalid-data preservation added.
+
+Quantitative indicators support optional target, actual and unit fields, with actual/target achievement distinct from the required-item checklist. The budget page defaults to a single project and allows changing selection. A fresh browser or explicit demo restore shows new fictional data; back up before restoring.
